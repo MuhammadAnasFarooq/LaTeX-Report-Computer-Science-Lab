@@ -1,0 +1,241 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[top=2.5cm,bottom=2.5cm,left=3cm,right=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+
+% Colors — pure black & white only
+\definecolor{black}{HTML}{000000}
+\definecolor{darkgray}{HTML}{333333}
+\definecolor{midgray}{HTML}{666666}
+\definecolor{lightgray}{HTML}{AAAAAA}
+\definecolor{rulergray}{HTML}{CCCCCC}
+\definecolor{urlblue}{HTML}{1a1a1a}
+
+% Hyperref settings — black links, no colored boxes
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=darkgray,
+    citecolor=black,
+    pdftitle={Portfolio Report - Computer Science Lab},
+    pdfauthor={Muhammad Anas Farooq},
+    bookmarksnumbered=true
+}
+
+% ---------- TYPOGRAPHY ----------
+% Section: large, bold, black, with thick bottom rule
+\titleformat{\section}
+    {\Large\bfseries\color{black}\MakeUppercase}
+    {}
+    {0em}
+    {}
+    [\vspace{2pt}\noindent\rule{\textwidth}{1.2pt}\vspace{4pt}]
+
+% Subsection: normal size, bold, black, thin underrule
+\titleformat{\subsection}
+    {\normalsize\bfseries\color{black}}
+    {}
+    {0em}
+    {}
+    [\vspace{1pt}\noindent\rule{0.35\textwidth}{0.4pt}\vspace{2pt}]
+
+\titlespacing*{\section}{0pt}{2em}{0.6em}
+\titlespacing*{\subsection}{0pt}{1.2em}{0.4em}
+
+% ---------- PAGE STYLE ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{Portfolio Report} \textemdash\ Computer Science Lab}
+\fancyhead[R]{\small Muhammad Anas Farooq}
+\fancyfoot[L]{\small\color{midgray}Gisma University of Applied Sciences}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.8pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% ---------- MISC ----------
+\setcounter{secnumdepth}{0}
+\setlist[itemize]{
+    leftmargin=1.8em,
+    itemsep=0.25em,
+    topsep=0.4em,
+    label={\small\textbullet}
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+
+%================================================================
+\begin{document}
+\thispagestyle{empty}
+
+% ---------- TITLE PAGE ----------
+\begin{center}
+    \vspace*{2.5cm}
+
+    {\fontsize{11}{13}\selectfont\color{midgray}\MakeUppercase{Gisma University of Applied Sciences}}\\[0.6em]
+    {\fontsize{11}{13}\selectfont\color{midgray}Computer Science Lab}
+
+    \vspace{1.2cm}
+    \noindent\rule{\textwidth}{1.5pt}\\[0.5em]
+    {\fontsize{36}{42}\selectfont\bfseries Portfolio Report}\\[0.3em]
+    \noindent\rule{\textwidth}{1.5pt}
+
+    \vspace{2.5cm}
+
+    \begin{tabular}{@{}>{\bfseries\color{darkgray}}p{3.5cm} @{\hspace{0.6cm}} p{8cm}@{}}
+        Name        & Muhammad Anas Farooq \\[0.5em]
+        Student ID  & GH-1046213 \\[0.5em]
+        Course      & BSc Computer Science \\[0.5em]
+        Module      & Computer Science Lab \\[0.5em]
+        Lecturer    & William Baker Morrison \\[0.5em]
+        Institution & Gisma University of Applied Sciences \\[0.5em]
+        Submission  & 24 June 2026 \\
+    \end{tabular}
+
+    \vfill
+
+    {\small\color{midgray}Academic Year 2025--2026}
+\end{center}
+
+\newpage
+
+% ---------- TABLE OF CONTENTS ----------
+\tableofcontents
+\newpage
+
+%================================================================
+\section{01 \quad Portfolio \& Job Links}
+
+\subsection{Website}
+\url{https://muhammadanasfarooq.github.io/Muhammad-Anas-Farooq-Portfolio/}
+
+\subsection{GitHub Portfolio}
+\url{https://github.com/MuhammadAnasFarooq/Muhammad-Anas-Farooq-Portfolio}
+
+\subsection{Job Link}
+\url{https://www.linkedin.com/jobs/view/4424853322}
+
+\subsection{Why This Job Matches My Portfolio}
+
+This is a junior software engineer in AI and Data Systems role, and it matches my portfolio because I already have knowledge about programming and problem solving through projects I have created for my portfolio. I also have interest in technology and AI which aligns with the job role and interests me to get this position.
+\subsection{Improvements Needed}
+
+To get this role and become stronger candidate I need to learn more about AI and data systems. I need to do AI driven projects to get knowledge about AI systems, data structures and algorithms. 
+\newline Another improvement I need is to learn German language which is very important for this role. Fluency in German is required for this role. 
+
+
+%================================================================
+\section{02 \quad Structure of the Portfolio}
+
+\subsection{Website Structure}
+
+This website is designed as a single page personal portfolio that introduces me as a Bachelor of Computer Science student and cybersecurity enthusiast. Portfolio has a user-friendly interface in which it guides visitors through brief introduction, about me, skills, languages, education, projects & strengths and contact page.
+
+\textbf{Landing page} contains my name, picture, academic status and a short summary about me. It informs visitors about my student status at Gisma University of Applied Sciences in Berlin and about my interests in programming and cybersecurity. The navigation panel at the top helps visitors to navigate through my portfolio and to quickly move to different sections of website.
+
+\textbf{About Me} section describes my personality and provides detailed introduction about my interests and multicultural background.  \textbf{Skills} section shows both my technical and soft skills including programming languages, teamwork and problem-solving problems etc.  \textbf{Languages} section shows my multi-language communication skills; these are important in international environments.  \textbf{Education} section shows my academic journey starting from secondary education in Saudi Arabia to current studies in Germany. 
+
+\textbf{CV} section shows my Curriculum Vitae created using LaTeX. Main purpose of adding CV was to give structured summary of my educational background and achievements. I chose LaTeX because it was my academic project to make this CV and it is also widely used in academic and technical fields for creating high quality documents. Latex provides well structured and better control over formatting document structure. CV is designed in a clean and minimalist design which prioritizes readability. It includes different sections such as education, projects and technical interests which describe my skills and understanding. Layout is very simple and easy to understand for recruiters and academic professionals. The CV can be modified by editing source code and it can be easily downloaded from my GitHub as well as portfolio.
+
+\textbf{Projects} section shows my practical programming language projects including Python and C++. This shows my theoretical concepts to real world problems. 
+
+\begin{itemize}
+    \item \textbf{CyberGuard Password Checker (Python):} It is a password checker program which checks passwords entered by users. It checks strength of passwords based on their length, numbers and special characters. This project helped me understand python syntax, conditional statements and problem-solving techniques.
+
+    \item \textbf{Bank Management System (C++):} It is a simple bank management program used to do operations such as creating accounts, depositing money, withdrawing money and viewing account information. By doing this project I understood concepts of object-oriented language, functions and file handling in C++.
+
+    \item \textbf{Battle of Choices Game (C++):} A simple command-line Snake-Water-Gun game built with C++. Players compete against the computer, and scores are tracked throughout the game. By making this game I understood about loops, random number generation and conditional logic.
+
+    \item \textbf{Task Vault (Python):} Task Vault is a simple command-line To-Do List application built with Python. In this program we can add tasks, view tasks and delete tasks. By making this program in python I learned how to use loops, if-else statements and list methods.
+\end{itemize}
+
+\textbf{Contact} section provides links to my GitHub, LinkedIn and email address encouraging internship opportunities and collaborations.
+\newline The order of website is simple starting from understanding about me, my education, skills and contacting me.
+
+\subsection{GitHub Repository Structure}
+
+GitHub repository structure is very easy and clear. It stores a .txt file which shows the code written for portfolio, a .png file which shows picture used in my website, index.html file which is linked and used to show portfolio website live and readme file which tells visitors briefly about the portfolio website. 
+
+%================================================================
+\section{03 \quad Design Decisions}
+
+\subsection{Visual Design and Colour Palette}
+
+The design of portfolio is modern and professional suitable for computer science students and cybersecurity enthusiasts. The color palette is dark and has a high contrast which gives website clean technology and cybersecurity related vibe.
+\newline Modern fonts and colors give website a polished and professional look. Bold titles make themselves prominent from the paragraphs which are easier for visitors to look at. The main purpose for selecting this design was to keep it simple and keep readability in mind.
+
+
+\subsection{Layout and Navigation}
+
+I wanted my website portfolio to be user friendly and easy to navigate, that’s why I decided to create my portfolio as a single page website. It allows users to navigate through websites easily and users don’t get lost between different pages.
+\newline The navigation bar above shows all the pages so visitors can easily move to whatever page they want. There is also a little spacing between different pages so the information and different pages don’t get mixed up and visitors can read information easily. This layout helps users to navigate through pages easily and improves overall visitors’ experience.
+
+
+\subsection{Responsiveness}
+
+The responsiveness of website is very important. The template I decided on works perfectly on computers, tablets and smartphones. The media and pages layout adjust themselves to different screen sizes.
+\newline On large screens the layout is spread out and easy to read. On mobile devices, all the sections automatically fit themselves according to screen size. The media and pictures also reduce their size and fit according to screen size. This ensures users have a good experience and visit website on whichever device they like.
+
+
+%================================================================
+\section{04 \quad Tools and Technologies}
+
+Several tools and technologies were used to create this portfolio website.
+
+\textbf{HTML} was used to create the layout of the website. It was used to organize the content into different sections like Home, About, Skills, Projects and Contact. Html elements make website more organized and easier to understand.
+
+\textbf{CSS} was used to design this website to improve appearance. CSS allowed me to control colors, fonts, spacing and layouts. CSS features also helped me to make this website responsive.
+
+\textbf{Git and GitHub} allowed me to save my work online and it is used to track any changes during the development. It also helped to improve and update the projects.
+
+\textbf{Visual Studio Code and CLion} were my main code editors. They provided useful features to write syntax of programs. They helped me make programs by highlighting problems and extensions that made development easier.
+
+\newline All these tools and technologies were used to make this portfolio website. These tools helped me to gain more knowledge about website development and more about programming skills.
+
+
+%================================================================
+\section{05 \quad Reflection}
+
+\subsection{Strengths}
+
+One of the biggest strengths of my portfolio is that it has a simple and professional design. The information is well organized and that makes it easy for visitors to understand my background and skills.
+\newline Another strength is responsiveness of the website. It works on all screen sizes and is responsive for users on mobile devices, tablets and computers to provide consistent experience.
+\newline My portfolio also shows my interests in different fields. In project section it shows projects I did in programming languages such as python and C++. This shows my skill in programming concepts and problem solving.
+\newline Another strength is that it shows my both technical and soft skills. Soft skills such as teamwork, communication and problem solving are very important in technological industry.
+\newline Project section is useful because it doesn’t only show listing of projects but also practical work that you can access through GitHub. Projects like CyberGaurd and Bank Management system show my willingness to learn and build real applications.
+
+
+\subsection{Weaknesses}
+
+There are many strengths in my portfolio but there are things that can be improved. The website doesn’t contain many interactive feature and it is very simple. More JavaScript features can be added which can make my website more engaging.
+\newline Another weakness is lack of back-end development. My portfolio website is mostly front-end designed and doesn’t show any skills about backend database or server related development.
+\newline These weaknesses exist due to lack of knowledge about programming languages as I am a first year Computer Science student and I am skill learning and exploring more advanced technologies. Creating this portfolio showed me what I have learned till now and where I have to improve myself.
+
+
+\subsection{Future Improvements}
+
+In future, I would improve my portfolio by adding new projects, providing detailed explanations and adding practical features on website. This will help visitors to understand my skills and development process easily.
+\newline I also want dark and light mode in my portfolio website so users can switch between them according to their likings. Also, I want to make a contact form which will be connected to email service.
+\newline I also want to add more designs and images in my portfolio which will change the look of my website and make it more attractive.
+\newline This portfolio shows my current skills and shows my learning journey. It shows my current knowledge as well as it is a strong foundation for my future development and professional growth.
+
+
+%================================================================
+\vfill
+\begin{center}
+    \noindent\rule{0.5\textwidth}{0.4pt}\\[0.4em]
+    {\small\color{midgray}
+    Muhammad Anas Farooq \textbullet\ GH-1046213 \textbullet\ Gisma University of Applied Sciences \textbullet\ 2026}
+\end{center}
+
+\end{document}
